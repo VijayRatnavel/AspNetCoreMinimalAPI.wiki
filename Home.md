@@ -76,4 +76,5 @@ _dotnet build_
 
 Run the API and Unit Test
 
-_dotnet test_
+_dotnet test --logger:"console;verbosity=detailed"_
+
